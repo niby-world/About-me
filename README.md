@@ -2,10 +2,10 @@
 
 I'm an AI creator from Poland making stuff just for fun. 
 
-You might have seen my **anime Home Alone recreation**—I first posted it on [Instagram](https://www.instagram.com/p/DhDEKfXIfog/) and it ended up going viral all over the internet.
+You might have seen my **anime Home Alone recreation**—I first posted it on this post -> [Instagram](https://www.instagram.com/p/DhDEKfXIfog/) and it ended up going viral all over the internet
 
 ### 🚀 Why I'm on GitHub
-A lot of people reached out asking *how* I got the look, pacing, and consistency right for the Home Alone video, so I made this account to share my process.
+A lot of people reached out asking *how* I managed to recreate the whole movie and realize the project itself, I'll be like linking resources of what prompt i used, images etc to achieve that result! 
 
 Here, I'll be uploading:
 * **Exact Prompts:** The text and image prompts I used for the scenes.
