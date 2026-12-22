@@ -6,6 +6,7 @@ You might have seen my **anime Home Alone recreation**—I first posted it on th
 
 ### 🚀 Why I'm on GitHub
 A lot of people reached out asking *how* I managed to recreate the whole movie and realize the project itself, I'll be like linking resources of what prompt i used, images etc to achieve that result! 
+yes and keep in mind github.com/niby-world is my ONLY github, anything else is fake and trying to impersonate me!
 
 Here, I'll be uploading:
 * **Exact Prompts:** The text and image prompts I used for the scenes.
@@ -16,3 +17,4 @@ Here, I'll be uploading:
 * **Instagram:** [@niby.world](https://www.instagram.com/p/DhDEKfXIfog/) — *Where I post my new videos first*
 * **TikTok:** [@niby.world](https://tiktok.com)
 * **X (Twitter):** [@nibyworld](https://x.com)
+
