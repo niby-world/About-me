@@ -1,19 +1,18 @@
-# Hey, I'm niby.world 👋
+# Hey, I'm Adam (niby.world) 👋
 
-I’m an AI creator and visual storyteller pushing the boundaries of generative video and nostalgia. 
+I'm an AI creator from Poland making stuff just for fun. 
 
-You might know me from my **AI Home Alone** project, which recently went viral after I first shared it on [Instagram](https://www.instagram.com/p/DhDEKfXIfog/). 
+You might have seen my **anime Home Alone recreation**—I first posted it on [Instagram](https://www.instagram.com/p/DhDEKfXIfog/) and it ended up going viral all over the internet.
 
 ### 🚀 Why I'm on GitHub
-After getting tons of messages asking *how* I pulled off the look, pacing, and consistency of the Home Alone piece, I decided to set up this space to share my process with the community. 
+A lot of people reached out asking *how* I got the look, pacing, and consistency right for the Home Alone video, so I made this account to share my process.
 
-Here, you'll find:
-* **Exact Prompts:** The text and image prompts used to generate the scenes.
-* **Workflows:** Step-by-step breakdowns of the tools and settings I use.
-* **Experiments:** Behind-the-scenes tests, fails, and upcoming AI video projects.
+Here, I'll be uploading:
+* **Exact Prompts:** The text and image prompts I used for the scenes.
+* **Workflows:** Step-by-step breakdowns of the tools and settings behind my videos.
+* **Experiments:** Random tests, outtakes, and upcoming projects.
 
-### 🌐 Connect & Follow
-* **Instagram:** [@niby.world](https://www.instagram.com/p/DhDEKfXIfog/) — *Where I drop all my latest AI videos first.*
-
----
-*Stay tuned—uploading the full Home Alone prompt breakdown soon!*
+### 🌐 Find me elsewhere
+* **Instagram:** [@niby.world](https://www.instagram.com/p/DhDEKfXIfog/) — *Where I post my new videos first*
+* **TikTok:** [@niby.world](https://tiktok.com)
+* **X (Twitter):** [@nibyworld](https://x.com)
